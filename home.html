@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>منصة الكرتون | الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        if (sessionStorage.getItem("isVIP") !== "yes") {
+            window.location.href = "index.html";
+        }
+    </script>
+</head>
+<body>
+    <div class="navbar">
+        <a href="home.html">الرئيسية</a>
+        <a href="about.html">جدول الحلقات</a>
+        <a href="watch.html">شاشة المشاهدة 📺</a>
+    </div>
+
+    <div class="container">
+        <h1 style="color: #ff5e00; text-align: center;">مرحباً بك في منصة الكرتون</h1>
+        <p>استمتع بمشاهدة أفضل مسلسلات الكرتون والأنيميشن بجودة عالية ودبلجة عربية احترافية.</p>
+
+        <img src="https://assets.voxcinemas.com/content/best-disney-movies-all-time_1724232453.jpg" alt="عالم ديزني والكرتون" style="width: 100%; border-radius: 10px; margin-bottom: 20px;">
+
+        <h3>أقسام المنصة:</h3>
+        <ul>
+            <li>أحدث حلقات Transformers Prime</li>
+            <li>أفلام ديزني الكلاسيكية</li>
+            <li>ركن سبيستون الذهبي</li>
+        </ul>
+    </div>
+</body>
+</html>

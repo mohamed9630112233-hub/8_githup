@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>منصة الكرتون | جدول الحلقات</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        if (sessionStorage.getItem("isVIP") !== "yes") {
+            window.location.href = "index.html";
+        }
+    </script>
+
+    <style>
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+        th { background-color: #ff5e00; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="home.html">الرئيسية</a>
+        <a href="about.html">جدول الحلقات</a>
+        <a href="watch.html">شاشة المشاهدة 📺</a>
+    </div>
+
+    <div class="container">
+        <h2 style="color: #ff5e00; text-align: center;">مواعيد عرض الكرتون 📅</h2>
+        
+        <table>
+            <tr>
+                <th>اسم الكرتون</th>
+                <th>اليوم</th>
+                <th>الساعة</th>
+                <th>التقييم</th>
+            </tr>
+            <tr>
+                <td>Transformers Prime</td>
+                <td>السبت</td>
+                <td>8:00 مساءً</td>
+                <td>⭐⭐⭐⭐⭐</td>
+            </tr>
+            <tr>
+                <td>The Lion King</td>
+                <td>الجمعة</td>
+                <td>9:00 مساءً</td>
+                <td>⭐⭐⭐⭐</td>
+            </tr>
+            <tr>
+                <td>LEGO Ninjago</td>
+                <td>الأحد</td>
+                <td>4:00 عصراً</td>
+                <td>⭐⭐⭐⭐⭐</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

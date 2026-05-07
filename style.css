@@ -1,0 +1,82 @@
+/* Tag Selector */
+body {
+    background-color: #f4f4f9; 
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+}
+
+/* Class Selector */
+.navbar {
+    background-color: #ff5e00;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    float: right;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    background-color: #cc4b00;
+    transition: 0.3s;
+}
+
+.container {
+    width: 75%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid #ff5e00;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* ID Selector */
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin: auto;
+    background-color: #fff3e6;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ffd0a6;
+}
+
+#contact-form input {
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#submit-btn {
+    background-color: #ff5e00;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#submit-btn:hover {
+    background-color: #e65500;
+}
+
+#error-message {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
